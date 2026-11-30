@@ -103,6 +103,7 @@ var scrapers = map[collector.Scraper]bool{
 	collector.ScrapeReplicaHost{}:                         false,
 	collector.ScrapeNdbinfoMemoryusage{}:                  true,
 	collector.ScrapeNdbinfoThreadstat{}:                   true,
+	collector.ScrapeNdbinfoCpustat{}:                      true,
 	collector.ScrapeNdbinfoClusterOperations{}:            true,
 	collector.ScrapeNdbinfoClusterTransactions{}:          true,
 	collector.ScrapeNdbinfoOperationsPerFragment{}:        true,
